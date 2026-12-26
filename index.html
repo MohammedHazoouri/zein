@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Most Iconic Birthday Ever 🎂</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;800&family=Caveat:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="floaties" aria-hidden="true"></div>
+
+<div id="loader">
+  <div class="spinner" aria-hidden="true">🎂</div>
+  <h2>Backstage pass: loading</h2>
+  <progress id="bar" max="100" value="0" aria-label="Loading progress"></progress>
+  <strong id="pct">0%</strong>
+  <p id="funny" aria-live="polite"></p>
+  <small id="asset"></small>
+  <button id="enter" class="btn" hidden>LET THE BIRTHDAY ERA BEGIN ✨</button>
+</div>
+
+<main id="main" inert>
+<header class="hero" id="top">
+  <button class="vip egg" data-egg="VIP access confirmed. Your only duty is to be adored."> Birthday VIP</button>
+  <button class="vinyl spin egg" aria-label="Spinning record" data-egg="Secret B-side unlocked: you are the favorite. Don’t tell the others."></button>
+  <h1>HAPPY BIRTHDAY,<br>YOU ICON! </h1>
+  <p class="sub">Welcom to the unteenager, zein</p>
+  <p class="hand wiggle">Tonight, the world revolves around YOU.<br> 20 YEARS of ZEIN .</p>
+  <div class="cake" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></div>
+  <button class="btn" data-go="#next-section">UNLOCK YOUR BIRTHDAY SURPRISE </button>
+  <button class="sticker egg" data-egg="You found lucky 13! 🫶 Make one extra wish.">20</button>
+</header>
+
+<section id="next-section" class="s-night">
+  <h2>THE OFFICIAL BIRTHDAY AWARDS</h2>
+  <p class="hint">Recognizing achievements that absolutely nobody asked for.</p>
+  <div id="awards" class="grid four"></div>
+</section>
+
+<section class="s-pink">
+  <h2>Okay, Jokes Aside... </h2>
+  <button id="envelope" class="envelope" aria-label="Open your letter"><span>💌</span><b>Tap to open</b></button>
+  <article id="letter" class="letter" dir="rtl" hidden><p id="typed" aria-hidden="true"></p><p id="full" class="sr"></p></article>
+</section>
+
+<section class="s-butter">
+  <h2>OUR ICONIC MOMENTS 📸</h2>
+  <p class="hint">Swipe, tap a photo, or use the arrows.</p>
+  <div id="stage" tabindex="0" aria-label="Photo carousel"></div>
+  <div class="nav">
+    <button id="prev" aria-label="Previous photo">◀</button>
+    <span id="count" aria-live="polite"></span>
+    <button id="next" aria-label="Next photo">▶</button>
+  </div>
+</section>
+
+<section class="s-night finale">
+  <h2>One last thing...</h2>
+  <div id="bigCake" class="cake big" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></div>
+  <button id="blow" class="btn">BLOW OUT YOUR CANDLES 🕯️</button>
+</section>
+
+<footer>
+  <p>Made with love, glitter, and an unreasonable amount of birthday energy. 💖</p>
+  <button class="egg butterfly" aria-label="Butterfly" data-egg="A butterfly says your next chapter looks gorgeous.">🦋</button>
+</footer>
+</main>
+
+<aside id="player" hidden aria-label="Music player">
+  <div class="vinyl small" id="disc"></div>
+  <button id="play" aria-label="Play or pause">▶️</button>
+  <button id="mute" aria-label="Mute or unmute">🔊</button>
+  <input id="seek" type="range" min="0" max="100" value="0" aria-label="Song progress">
+  <span id="time">0:00</span>
+</aside>
+<button id="up" aria-label="Back to top" hidden>⬆️</button>
+<div id="toast" role="status"></div>
+
+<dialog id="party">
+  <h2>THIS IS YOUR YEAR. MAKE IT ICONIC.</h2>
+  <p>اسف انو الموقع قصير وما حسيتو كتير معبر بس بتعرف فترة ضغط وكذا يعني سهران لوش الصبح اني اعملو اكيد ماني مركز شو مهبص فيه لهيك انبسط فيه وهيك حس بالمحبة.</p>
+  <p>Happy Birthday, ZEIN. The world is lucky to have you. </p>
+  <button id="replay" class="btn">REPLAY MY BIRTHDAY ERA </button>
+</dialog>
+<audio id="song" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
